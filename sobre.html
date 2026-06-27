@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- SEO Básico -->
+    <title>Sobre Mim | Carlos Augusto Kviatkowsky - Portfolio Pessoal</title>
+    <meta name="description" content="Saiba mais sobre Carlos Augusto Kviatkowsky, sua formação, experiência profissional como Desenvolvedor Full Stack, e suas principais habilidades técnicas.">
+    <meta name="keywords" content="Desenvolvedor Full Stack, Sobre Mim, Biografia, Experiência, Educação, Habilidades, NextJS, Java Spring, Postgres, Oracle, Golang">
+    <meta name="author" content="Carlos Augusto Kviatkowsky">
+    
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>⚡</text></svg>">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/about.css">
+</head>
+<body>
+
+    <!-- Header & Menu de Navegação -->
+    <header class="header" id="main-header">
+        <div class="container navbar">
+            <a href="index.html" class="logo" id="nav-logo">Carlos Kviatkowsky</a>
+
+            <ul class="nav-links" id="nav-links">
+                <li><a href="index.html" class="nav-link" id="link-inicio">Início</a></li>
+                <li><a href="sobre.html" class="nav-link active" id="link-sobre">Sobre Mim</a></li>
+                <li><a href="projetos.html" class="nav-link" id="link-projetos">Projetos</a></li>
+                <li><a href="contato.html" class="nav-link" id="link-contato">Contato</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <button class="theme-btn" id="theme-btn" aria-label="Alternar tema escuro/claro">
+                    <svg class="moon-icon" viewBox="0 0 24 24">
+                        <path d="M12 3c.132 0 .263 0 .393.007a7.5 7.5 0 0 0 7.92 12.446A9 9 0 1 1 12 3z"/>
+                    </svg>
+                    <svg class="sun-icon" viewBox="0 0 24 24">
+                        <path d="M12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10zM2 13h2v-2H2v2zm18 0h2v-2h-2v2zM11 2v2h2V2h-2zm0 18v2h2v-2h-2zM5.99 4.58L4.58 5.99l1.41 1.41 1.41-1.41-1.41-1.41zm12.02 12.02l-1.41 1.41 1.41 1.41 1.41-1.41-1.41-1.41zM5.99 19.41l1.41 1.41 1.41-1.41-1.41-1.41-1.41 1.41zm12.02-12.02l1.41-1.41-1.41-1.41-1.41 1.41 1.41 1.41z"/>
+                    </svg>
+                </button>
+                <button class="menu-btn" id="menu-btn" aria-label="Menu principal">
+                    <div class="menu-btn-burger"></div>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Conteúdo Principal -->
+    <main class="main-content">
+        
+        <!-- Seção de Biografia -->
+        <section class="section container" id="about-intro">
+            <div class="section-header">
+                <h2>Sobre Mim</h2>
+                <p>Uma breve introdução sobre quem eu sou, minha trajetória e paixão por tecnologia.</p>
+            </div>
+
+            <div class="about-grid">
+                <!-- Imagem Lateral -->
+                <div class="about-img-box">
+                    <img src="img/avatar.jpg" alt="Foto do Desenvolvedor Carlos Augusto Kviatkowsky">
+                </div>
+
+                <!-- Texto Biográfico -->
+                <div class="about-text">
+                    <h3>Eu sou Carlos Augusto Kviatkowsky, desenvolvedor Full Stack focado em construir sistemas escaláveis e eficientes.</h3>
+                    <p>
+                        Iniciei meu caminho no desenvolvimento de software há mais de dois anos, desenvolvendo desde a lógica interna de banco de dados SQL até interfaces ricas e integradas. Tenho grande facilidade em atuar de ponta a ponta em projetos digitais.
+                    </p>
+                    <p>
+                        Hoje me concentro no desenvolvimento full stack de alto nível, utilizando o poder do framework Next.js para construir interfaces web ultra rápidas, em conjunto com o poder e a segurança do Java Spring Boot e a agilidade de concorrência em Golang para APIs resilientes. Gerencio meus modelos de persistência usando relatórios analíticos em PostgreSQL e Oracle Database.
+                    </p>
+
+                    <!-- Detalhes Pessoais Rápidos -->
+                    <div class="personal-info">
+                        <div class="info-item">
+                            <span class="label">Nome</span>
+                            <span class="value">Carlos Augusto Kviatkowsky</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="label">E-mail</span>
+                            <span class="value">carloskviatkowsky@gmail.com</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="label">Cidade</span>
+                            <span class="value">Jaraguá do sul</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="label">Disponibilidade</span>
+                            <span class="value">Freelancer & CLT</span>
+                        </div>
+                    </div>
+
+                    <a href="contato.html" class="btn btn-primary" id="btn-contratar">Entrar em contato</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção de Habilidades (Skills) -->
+        <section class="section section-bg" id="skills-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Minhas Habilidades</h2>
+                    <p>Tecnologias e ferramentas que domino e utilizo para dar vida aos projetos.</p>
+                </div>
+
+                <div class="skills-grid">
+                    <!-- Coluna 1: Front-End & Core -->
+                    <div class="skills-col">
+                        <h3 class="skill-category-title">Front-End & Core</h3>
+                        
+                        <!-- Skill 1: Next.js -->
+                        <div class="skill-bar-wrapper">
+                            <div class="skill-info">
+                                <span class="skill-name">Next.js (SSR / SSG / React)</span>
+                                <span class="skill-percent">90%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-fill" data-width="90%"></div>
+                            </div>
+                        </div>
+
+                        <!-- Skill 2: JavaScript & TypeScript -->
+                        <div class="skill-bar-wrapper">
+                            <div class="skill-info">
+                                <span class="skill-name">JavaScript & TypeScript</span>
+                                <span class="skill-percent">90%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-fill" data-width="90%"></div>
+                            </div>
+                        </div>
+
+                        <!-- Skill 3: HTML5 / CSS3 -->
+                        <div class="skill-bar-wrapper">
+                            <div class="skill-info">
+                                <span class="skill-name">HTML5 & CSS3 (Flexbox/Grid/Tailwind)</span>
+                                <span class="skill-percent">90%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-fill" data-width="90%"></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Coluna 2: Back-End & DB -->
+                    <div class="skills-col">
+                        <h3 class="skill-category-title">Back-End & Bancos de Dados</h3>
+
+                        <!-- Skill 4: Java Spring -->
+                        <div class="skill-bar-wrapper">
+                            <div class="skill-info">
+                                <span class="skill-name">Java Spring Boot & JPA</span>
+                                <span class="skill-percent">100%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-fill" data-width="100%"></div>
+                            </div>
+                        </div>
+                           <!-- Skill 5: Postgres & Oracle DB -->
+                        <div class="skill-bar-wrapper">
+                            <div class="skill-info">
+                                <span class="skill-name">Bancos de Dados (PostgreSQL & Oracle DB)</span>
+                                <span class="skill-percent">95%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-fill" data-width="95%"></div>
+                            </div>
+                        </div>
+
+                        <!-- Skill 6: Golang -->
+                        <div class="skill-bar-wrapper">
+                            <div class="skill-info">
+                                <span class="skill-name">Golang (APIs / Concorrência)</span>
+                                <span class="skill-percent">80%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-fill" data-width="80%"></div>
+                            </div>
+                        </div>
+
+                     
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção Linha do Tempo (Timeline) -->
+        <section class="section container" id="timeline-section">
+            <div class="section-header">
+                <h2>Trajetória Acadêmica e Profissional</h2>
+                <p>Um resumo da minha jornada acadêmica e profissional até o momento.</p>
+            </div>
+
+            <div class="timeline-grid">
+                <!-- Coluna: Experiência Profissional -->
+                <div class="timeline-col">
+                    <h3 class="timeline-title">Experiência Profissional</h3>
+                    <div class="timeline">
+                        
+                        <!-- Item 1 -->
+                        <div class="timeline-item">
+                            <div class="timeline-dot"></div>
+                            <span class="timeline-date">MAI 2025 - Presente</span>
+                            <h4>Desenvolvedor Full Stack</h4>
+                            <div class="timeline-subtitle">WEG</div>
+                            <p>Responsável por desenvolver soluções completas para a digitalização e industria 5.0 na WEG </p>
+                        </div>
+
+                        <!-- Item 2 -->
+                        <div class="timeline-item">
+                            <div class="timeline-dot"></div>
+                            <span class="timeline-date">AGO 2023 - 2025 ABR</span>
+                            <h4>Aprendizagem industrial - Desenvolvimento de software</h4>
+                            <div class="timeline-subtitle">WEG</div>
+                            <p>Curso de desenvolvedor de software do CentroWEG de 2884 horas. O curso abrageu todas as partes do ciclo 
+                                do desenvolvimento de software.Como Desenvolvimento de requisitos
+                            </p>
+                        </div>
+
+                    </div>
+                </div>
+
+                <!-- Coluna: Formação Acadêmica -->
+                <div class="timeline-col">
+                    <h3 class="timeline-title">Formação Acadêmica</h3>
+                    <div class="timeline">
+                        
+                        <!-- Item 1 -->
+                        <div class="timeline-item">
+                            <div class="timeline-dot"></div>
+                            <span class="timeline-date">AGO 2024 - Presente</span>
+                            <h4>Engenharia de software</h4>
+                            <div class="timeline-subtitle">Unicesumar</div>
+                            <p>Foco nos conceitos de engenharia de software, modelagem de banco de dados SQL, lógica de programação estruturada, orientação a objetos e desenvolvimento web front-end e back-end.</p>
+                        </div>
+
+                           <!-- Item 2 -->
+                        <div class="timeline-item">
+                            <div class="timeline-dot"></div>
+                            <span class="timeline-date">AGO 2023 - 2025 ABR</span>
+                            <h4>Aprendizagem industrial - Desenvolvimento de software</h4>
+                            <div class="timeline-subtitle">WEG</div>
+                            <p>Curso de desenvolvedor de software do CentroWEG de 2884 horas. O curso abrageu todas as partes do ciclo 
+                                do desenvolvimento de software.Como Desenvolvimento de requisitos
+                            </p>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer (Rodapé) -->
+    <footer class="footer" id="main-footer">
+        <div class="container footer-content">
+            <a href="index.html" class="logo">Carlos Kviatkowsky</a>
+            <ul class="footer-links">
+                <li><a href="index.html" class="footer-link">Início</a></li>
+                <li><a href="sobre.html" class="footer-link">Sobre Mim</a></li>
+                <li><a href="projetos.html" class="footer-link">Projetos</a></li>
+                <li><a href="contato.html" class="footer-link">Contato</a></li>
+            </ul>
+            <p class="copyright">&copy; 2026 Carlos Augusto Kviatkowsky. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/skills.js"></script>
+</body>
+</html>
